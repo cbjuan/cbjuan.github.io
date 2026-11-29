@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Juan Cruz-Benito</title><link>https://juancb.es/</link><atom:link href="https://juancb.es/index.xml" rel="self" type="application/rss+xml"/><description>Juan Cruz-Benito</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><copyright>©</copyright><image><url>https://juancb.es/media/sharing.jpg</url><title>Juan Cruz-Benito</title><link>https://juancb.es/</link></image><item><title>qiskit-ibm-transpiler Ranks #4 in Unitary Foundation 2026 Survey</title><link>https://juancb.es/blog/2026-qiskit-ibm-transpiler-unitary-foundation/</link><pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate><guid>https://juancb.es/blog/2026-qiskit-ibm-transpiler-unitary-foundation/</guid><description>&lt;p&gt;🏆 Three years in a row!&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Juan Cruz-Benito</title><link>https://juancb.es/</link><atom:link href="https://juancb.es/index.xml" rel="self" type="application/rss+xml"/><description>Juan Cruz-Benito</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><copyright>©</copyright><image><url>https://juancb.es/media/sharing.jpg</url><title>Juan Cruz-Benito</title><link>https://juancb.es/</link></image><item><title>From AI to AI for Science</title><link>https://juancb.es/events/2026_irnasa_csic/</link><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><guid>https://juancb.es/events/2026_irnasa_csic/</guid><description>&lt;p&gt;
+&lt;figure &gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="The audience at IRNASA-CSIC during the talk &amp;ldquo;From AI to AI for Science&amp;rdquo;."
+srcset="https://juancb.es/events/2026_irnasa_csic/audience_hu_3758a2baaddf3e35.webp 320w, https://juancb.es/events/2026_irnasa_csic/audience_hu_10c9a45a5fe24344.webp 480w, https://juancb.es/events/2026_irnasa_csic/audience_hu_ade8be3f8e5917ab.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://juancb.es/events/2026_irnasa_csic/audience_hu_3758a2baaddf3e35.webp"
+width="760"
+height="570"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>qiskit-ibm-transpiler Ranks #4 in Unitary Foundation 2026 Survey</title><link>https://juancb.es/blog/2026-qiskit-ibm-transpiler-unitary-foundation/</link><pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate><guid>https://juancb.es/blog/2026-qiskit-ibm-transpiler-unitary-foundation/</guid><description>&lt;p&gt;🏆 Three years in a row!&lt;/p&gt;
 &lt;p&gt;For the third consecutive year,
 is among the 5 most used libraries in the &lt;em&gt;Full-stack development platforms, compilers, and simulators&lt;/em&gt; category of the
 . This year it ranks #4, right after Qiskit, Qiskit Aer and PennyLane, and ahead of the Classiq library.&lt;/p&gt;
